@@ -1,0 +1,52 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ── Data  (keep directory, ignore files) ─────────────────────────────────────
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.json
+data/*.db
+!data/.gitkeep
+
+# ── Trained models ────────────────────────────────────────────────────────────
+models/*.pkl
+models/*.joblib
+models/*.h5
+!models/.gitkeep
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+secrets.yaml
+credentials.json
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+.pytest_cache/
